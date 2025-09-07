@@ -1,0 +1,22 @@
+Resumo
+Redes neurais constituem um campo da ciência da
+computação ligado à inteligência artificial, buscando
+implementar modelos matemáticos que se assemelhem às
+estruturas neurais biológicas. Nesse sentido, apresentam
+capacidade de adaptar os seus parâmetros como resultado
+da interação com o meio externo, melhorando gradativamente
+o seu desempenho na solução de um determinado problema.
+A utilização de redes neurais em sistemas computacionais
+de recuperação de informação permite atribuir um caráter
+dinâmico a tais sistemas, dado que as representações dos
+documentos podem ser reavaliadas e alteradas de acordo
+com a especificação de relevância atribuída pelos usuários
+aos documentos recuperados. O presente trabalho apresenta
+as principais iniciativas de se aplicarem os conceitos de
+redes neurais aos sistemas de recuperação de informação e
+avalia sua aplicabilidade em grandes bases documentais,
+como é o caso da Web.
+
+Palavras-chave
+Redes neurais. Recuperação de informação. Sistemas
+adaptativos.
